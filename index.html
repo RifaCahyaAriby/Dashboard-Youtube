@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="icon-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <a href="#" class="logo">
+        <svg viewBox="0 0 90 20" class="yt-logo-svg" xmlns="http://www.w3.org/2000/svg">
+          <path d="M27.97 3.74C27.6 2.35 26.5 1.25 25.1.88 22.9.3 14 .3 14 .3S5.1.3 2.9.88C1.5 1.25.4 2.35.03 3.74-.5 5.94-.5 10.2-.5 10.2s0 4.26.53 6.46c.37 1.39 1.47 2.49 2.87 2.86C5.1 20 14 20 14 20s8.9 0 11.1-.58c1.4-.37 2.5-1.47 2.87-2.86.53-2.2.53-6.46.53-6.46s0-4.26-.53-6.46z" fill="#ff0000"/>
+          <path d="M11.2 14.2l7.4-4-7.4-4v8z" fill="#fff"/>
+          <text x="32" y="15" font-family="Roboto,sans-serif" font-size="14" font-weight="700" fill="currentColor">YouTube</text>
+        </svg>
+        <span class="country-badge">ID</span>
+      </a>
+    </div>
+
+    <div class="nav-center">
+      <div class="search-bar">
+        <input type="text" placeholder="Lorem ipsum..." class="search-input" />
+        <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      <button class="icon-btn mic-btn"><i class="fa-solid fa-microphone"></i></button>
+    </div>
+
+    <div class="nav-right">
+      <button class="icon-btn create-btn">
+        <i class="fa-solid fa-plus"></i> Buat
+      </button>
+      <button class="icon-btn notif-btn">
+        <i class="fa-solid fa-bell"></i>
+        <span class="badge">9+</span>
+      </button>
+      <div class="avatar">L</div>
+    </div>
+  </header>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <nav class="sidebar-nav">
+      <a href="#" class="sidebar-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Beranda</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <i class="fa-solid fa-film"></i>
+        <span>Shorts</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <i class="fa-solid fa-rss"></i>
+        <span>Subscription</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <i class="fa-regular fa-user"></i>
+        <span>Anda</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- Filter Chips -->
+    <div class="filter-bar">
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active">Semua</button>
+        <button class="chip">Game</button>
+        <button class="chip">Musik</button>
+        <button class="chip">Live</button>
+        <button class="chip">Memasak</button>
+        <button class="chip">Hewan Peliharaan</button>
+        <button class="chip">Animasi</button>
+        <button class="chip">Sepak Bola</button>
+        <button class="chip">Petualangan</button>
+        <button class="chip">Baru Diupload</button>
+        <button class="chip">Ditonton</button>
+        <button class="chip">Baru untuk Anda</button>
+      </div>
+    </div>
+
+    <!-- Video Grid -->
+    <div class="video-grid" id="videoGrid">
+
+      <!-- Card 1 -->
+      <div class="video-card" data-id="1">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">
+            <div class="thumb-text">Lorem Ipsum</div>
+            <span class="duration">1:36:04</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#e74c3c;">L</div>
+          <div class="card-meta">
+            <h3 class="card-title">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod</h3>
+            <p class="card-channel">Lorem Channel</p>
+            <p class="card-stats">4,3 jt ditonton &bull; 2 jam lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="video-card" data-id="2">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #191414 0%, #1db954 150%);">
+            <div class="thumb-text" style="color:#1db954;">Ipsum Dolor</div>
+            <span class="duration">1:02:38</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#1db954;">I</div>
+          <div class="card-meta">
+            <h3 class="card-title">Ipsum dolor sit amet | consectetur adipiscing elit | sed do eiusmod tempor…</h3>
+            <p class="card-channel">Ipsum Official</p>
+            <p class="card-stats">1,6 jt ditonton &bull; 1 bulan lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="video-card" data-id="3">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(160deg, #e8cfa0, #c9a96e, #8b5e3c);">
+            <div class="thumb-text">Dolor Amet</div>
+            <span class="duration">17:09</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#3498db;">D</div>
+          <div class="card-meta">
+            <h3 class="card-title">Dolor sit amet consectetur!! Adipiscing elit sed do eiusmod tempor incididunt!!</h3>
+            <p class="card-channel">Dolor Channel <i class="fa-solid fa-circle-check verified-icon"></i></p>
+            <p class="card-stats">1,9 jt ditonton &bull; 3 jam lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="video-card" data-id="4">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="thumb-text">Sit Amet</div>
+            <span class="duration">12:45</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#9b59b6;">S</div>
+          <div class="card-meta">
+            <h3 class="card-title">Sit amet consectetur adipiscing - Top 10 elit sed do eiusmod tempor</h3>
+            <p class="card-channel">Sit Amet Official</p>
+            <p class="card-stats">2,1 jt ditonton &bull; 5 jam lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="video-card" data-id="5">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="thumb-text">Consectetur</div>
+            <span class="duration">8:22</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#e74c3c;">C</div>
+          <div class="card-meta">
+            <h3 class="card-title">Consectetur adipiscing elit sed do eiusmod - Tempor incididunt ut labore</h3>
+            <p class="card-channel">Consectetur Channel</p>
+            <p class="card-stats">890 rb ditonton &bull; 2 hari lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="video-card" data-id="6">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="thumb-text">Adipiscing</div>
+            <span class="duration">22:17</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#27ae60;">A</div>
+          <div class="card-meta">
+            <h3 class="card-title">Adipiscing elit sed do eiusmod tempor - Incididunt ut labore et dolore magna</h3>
+            <p class="card-channel">Adipiscing Media</p>
+            <p class="card-stats">5,3 jt ditonton &bull; 1 hari lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="video-card" data-id="7">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);">
+            <div class="thumb-text" style="color:#222;">Elit Sed</div>
+            <span class="duration">5:33</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#f39c12;">E</div>
+          <div class="card-meta">
+            <h3 class="card-title">Elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</h3>
+            <p class="card-channel">Elit Ipsum TV</p>
+            <p class="card-stats">320 rb ditonton &bull; 4 hari lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="video-card" data-id="8">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);">
+            <div class="thumb-text">Do Eiusmod</div>
+            <span class="duration">44:01</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#16a085;">D</div>
+          <div class="card-meta">
+            <h3 class="card-title">Do eiusmod tempor incididunt ut labore et dolore magna aliqua enim</h3>
+            <p class="card-channel">Do Eiusmod Studio <i class="fa-solid fa-circle-check verified-icon"></i></p>
+            <p class="card-stats">7,8 jt ditonton &bull; 6 jam lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="video-card" data-id="9">
+        <div class="thumb-wrap">
+          <div class="thumb" style="background: linear-gradient(135deg, #fc5c7d 0%, #6a3093 100%);">
+            <div class="thumb-text">Tempor Inc</div>
+            <span class="duration">9:58</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="channel-avatar" style="background:#8e44ad;">T</div>
+          <div class="card-meta">
+            <h3 class="card-title">Tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam</h3>
+            <p class="card-channel">Tempor Network</p>
+            <p class="card-stats">1,2 jt ditonton &bull; 3 hari lalu</p>
+          </div>
+          <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== SHORTS SECTION ===== -->
+    <section class="shorts-section">
+      <div class="section-header">
+        <div class="section-title">
+          <span class="shorts-icon">▶</span>
+          <h2>Shorts</h2>
+        </div>
+        <button class="icon-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+      </div>
+
+      <div class="shorts-row" id="shortsRow">
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+            <div class="short-label">Lorem Ipsum</div>
+            <span class="short-duration">0:58</span>
+          </div>
+          <p class="short-title">Lorem ipsum dolor sit amet consectetur</p>
+          <p class="short-views">2,3 jt ditonton</p>
+        </div>
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(160deg, #f953c6, #b91d73);">
+            <div class="short-label">Dolor Sit<br/><small>Amet Lorem</small></div>
+            <span class="short-duration">0:45</span>
+          </div>
+          <p class="short-title">Dolor sit amet consectetur adipiscing elit sed</p>
+          <p class="short-views">1,1 jt ditonton</p>
+        </div>
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+            <div class="short-label" style="color:#000;">Ipsum<br/>Consectetur<br/>Adipiscing</div>
+            <span class="short-duration">0:59</span>
+          </div>
+          <p class="short-title">Ipsum consectetur adipiscing elit tempor</p>
+          <p class="short-views">3,7 jt ditonton</p>
+        </div>
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(135deg, #ffd89b, #19547b);">
+            <div class="short-label">Elit Sed Do</div>
+            <span class="short-duration">0:30</span>
+          </div>
+          <p class="short-title">Elit sed do eiusmod tempor incididunt labore</p>
+          <p class="short-views">987 rb ditonton</p>
+        </div>
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+            <div class="short-label" style="color:#e94560;">Ut Labore</div>
+            <span class="short-duration">0:52</span>
+          </div>
+          <p class="short-title">Ut labore et dolore magna aliqua enim veniam</p>
+          <p class="short-views">4,5 jt ditonton</p>
+        </div>
+
+        <div class="short-card">
+          <div class="short-thumb" style="background: linear-gradient(135deg, #ee9ca7, #ffdde1);">
+            <div class="short-label" style="color:#333;">Magna Aliqua</div>
+            <span class="short-duration">0:41</span>
+          </div>
+          <p class="short-title">Magna aliqua enim ad minim veniam quis nostrud</p>
+          <p class="short-views">650 rb ditonton</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
